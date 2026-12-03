@@ -1,0 +1,1 @@
+Round 14. True long-spacing same-type pairs, actual coprime canonical prefixes d,e and complementary primes. Extend aggregate conditional-quotient upper estimates past product X^.25, test the high-product sparse support, examine full-prefix factor switching and assess constants against the finite homogeneous budget. No finite-length or starting-value search.

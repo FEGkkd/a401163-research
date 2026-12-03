@@ -1,0 +1,4 @@
+'A401163.RoundFourteen.exposure_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFourteen.iterated_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFourteen.tag_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFourteen.block_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
