@@ -1,0 +1,11 @@
+A401163 round 15
+plan 1056540
+root types 1057855
+sieve surplus 1057858
+calibration 1057869
+quadratic suffix 1057880
+two-site factors 1058025
+divisor records 1058441
+auxiliary Lean 0
+original check 1 (upstream proof hole)
+lease released missing_lemma 0 ok

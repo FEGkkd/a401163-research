@@ -1,0 +1,1 @@
+PLAN: round 15, A401163 only. On the macroscopic spacing sector, use the actual residual factor counts at the .19 empty leaf, prove a coupled homogeneous/all-type bound and test the calibrated constants even with this branch treated exactly. Explore a positive removal from the Selberg majorant and exact character/visible-factor formulas. No finite length or orbit surveys.

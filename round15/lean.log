@@ -1,0 +1,8 @@
+'A401163.RoundFifteen.root_type_projectors' depends on axioms: [propext]
+'A401163.RoundFifteen.split_record_types' depends on axioms: [propext]
+'A401163.RoundFifteen.root_pair_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFifteen.quadratic_suffix_identity' depends on axioms: [propext]
+'A401163.RoundFifteen.squared_gap_shift' depends on axioms: [propext, Quot.sound]
+'A401163.RoundFifteen.affine_factor_switch' depends on axioms: [propext, Quot.sound]
+'A401163.RoundFifteen.gap_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFifteen.witness_constants' depends on axioms: [propext, Classical.choice, Quot.sound]

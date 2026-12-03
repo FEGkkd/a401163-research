@@ -1,0 +1,9 @@
+{"ok":true,"problem":"oeis-a401163","id":1056540}
+{"ok":true,"problem":"oeis-a401163","id":1057855}
+{"ok":true,"problem":"oeis-a401163","id":1057858}
+{"ok":true,"problem":"oeis-a401163","id":1057869}
+curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to lefttosolve.com:443 
+{"ok":true,"problem":"oeis-a401163","id":1057880}
+{"ok":true,"problem":"oeis-a401163","id":1058025}
+curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to lefttosolve.com:443 
+{"ok":true,"problem":"oeis-a401163","id":1058441}

@@ -1,0 +1,43 @@
+{
+  "audit_skill": "proof-checker",
+  "verdict": "FAIL",
+  "reason_code": "critical_gap",
+  "summary": "Scoped mathematical reviews accepted the partial estimates and their range conditions. The comparison for the complete homogeneous budgets and the original Lean target are open.",
+  "audited_input_hashes": {
+    "Root-types.md": "sha256:8ce5526823ec634763e6716d2c1a88734d1dfcbb7b23c0f74f922361f22dc0d7",
+    "Sieve-surplus.md": "sha256:c3f4301aa35191d1b867b5067d405137f9c7ff45ea477c2e8e69a69f237b4131",
+    "Calibration.md": "sha256:44cb15fe623466401cf70ea97b50b73297c6a09f9dd20fbfe502c69d8837ecfe",
+    "Digit-gaps.md": "sha256:6bf666bfadb05234e2b6a5877dacfb6b2ce1d03d979da11e761850b65794a953",
+    "Two-site-factors.md": "sha256:fb80388a236ae1eb2ebaeba1f661787cd30535eb553a1dd060aee749d33a0343",
+    "Divisor-records.md": "sha256:14d12a4a2f0e2d52a87eecb70bc13449735dc7fbc87ddbbac69907e84be3e14a",
+    "RootBudget.lean": "sha256:356f50c5cfd9e45d0da3f8e204d9208e0cf3d57a830aa53a703c83d77930273e"
+  },
+  "trace_path": "Verification.md",
+  "reviewer_family": "openai",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "generated_at": "2026-12-03 05:31:31 UTC",
+  "details": {
+    "reviewers": [
+      "leafreview15",
+      "parityreview15",
+      "sieverev15"
+    ],
+    "reviewed": [
+      "true empty-root linear lower sieve; squarefree removal; macroscopic Jensen; phase projectors",
+      "positive losses in two distinct summands of the original Selberg tree",
+      "finite comparisons including the fully marked rectangle; pointwise type disjointness",
+      "quadratic suffix bound, free-prefix exponent and rational slope conditions",
+      "divisor switching including U=0 and U=-4Delta; complete bucket deletion and record multiplicities"
+    ],
+    "issues": [
+      {
+        "id": "H3",
+        "severity": "CRITICAL",
+        "location": "Original H3 and main",
+        "note": "No calibrated count of true macroscopic small-multiplicity groups or full quotient-primality estimate was obtained. None of the partial theorems asserts this step."
+      }
+    ],
+    "scope": "Mathematical review is provisional. Lean checks only the declarations listed in Verification.md."
+  }
+}
