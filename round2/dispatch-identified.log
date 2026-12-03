@@ -1,0 +1,7 @@
+remote: Internal Server Error        
+remote: Request ID BB65:B5407:13E2549:1CD8321:6B0FF50D        
+remote: Time 2026-12-02T10:38:24Z
+To https://github.com/FEGkkd/open-math-agents.git
+ ! [remote rejected]     470c722fead614f9ea6ad011ad20d6d254e0aebf -> oma/batch-20261202-102949-3d80 (Internal Server Error)
+error: failed to push some refs to 'https://github.com/FEGkkd/open-math-agents.git'
+oma: could not push oma/batch-20261202-102949-3d80 to your fork; run tools/oma.sh send again (your batch is kept)

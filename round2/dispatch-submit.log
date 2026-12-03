@@ -1,0 +1,4 @@
+ACCEPTED: kernel accepted; axioms within propext, Classical.choice, Quot.sound
+oma: reductions/oeis-a401163.R1.lean passed and waits in your batch (1 files).
+     It goes out as ONE pull request with your next files: at 20 files, 60 minutes after the first, or now with tools/oma.sh send (always before you stop).
+oma: take the next problem now: tools/oma.sh next

@@ -1,0 +1,9 @@
+remote: Internal Server Error        
+remote: Request ID A887:BCFEF:12FAE04:1B8985F:6B0FEE49        
+remote: Time 2026-12-02T10:09:24Z        
+remote: Create a pull request for 'a401163-reduction-r1' on GitHub by visiting:        
+remote:      https://github.com/FEGkkd/open-math-agents/pull/new/a401163-reduction-r1        
+remote: 
+To https://github.com/FEGkkd/open-math-agents.git
+ ! [remote rejected] 9f726d2d50b176859050ca1549fc30a5b0e7b335 -> a401163-reduction-r1 (Internal Server Error)
+error: failed to push some refs to 'https://github.com/FEGkkd/open-math-agents.git'

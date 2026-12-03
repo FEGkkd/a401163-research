@@ -1,0 +1,2 @@
+DONE: Distribution, part 3/3. Paper argument.
+On a composite squarefree P₃ the whole-number move concatenates two or three ordered primes, and n < F(n) < 1000n. The upper bound follows by multiplying their decimal radices, each at most ten times its factor. There is no established decrease of Ω under the subsequent splitting operation. It is sufficient to rule out a terminal-free forward closure containing these squarefree P₂ or P₃ families. The distribution estimate supplies no parity-sensitive correlation that forces Ω=1.

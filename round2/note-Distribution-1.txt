@@ -1,0 +1,21 @@
+DONE: Distribution, part 1/3. Paper argument.
+# A reachable squarefree integer with at most three prime factors
+
+**Paper theorem, with a replayed finite certificate.** Fix an active state whose decimal form is A333B, where A and B are concatenations of prime tokens and the final digit is coprime to ten. There are infinitely many reachable squarefree integers with at most three prime factors. Their least prime factor can tend to infinity. If the process stops on encountering a prime, truncate any witness at its first prime. Consequently, every counterexample to the original conjecture would reach infinitely many squarefree semiprimes or products of three distinct primes. The sieve argument below has not been formalized in Lean.
+
+### Rewritable digit sets
+
+Take Q = 10^8. Start with every nonempty all-7 word of length at most eight. Enumerate splits of each word reached, retaining outputs below Q. The C++ search produces a parent, a cut mask and an output for each new vertex. The independent Python verifier checks 1,367,463 distinct vertices in parent-before-child order. It factors each recorded segment by trial division, checks that some segment is composite, rejects illegal cuts, and reconstructs the output. This certifies a set D of 1,340,594 different eight-digit words. All end in units modulo ten. Their differences have gcd 2. Only the witnessed inclusion is needed.
+
+For any k letters of D, sum the lengths of their all-7 sources. Repeatedly rewrite 333 to 3337 until that many sevens follow A333. Split the run into its designated source words. Replay the k paths one at a time. The untouched sources are prime-tokenizable, as are all completed or partially transformed fragments, so each outside token can be frozen. Zero-step letters can stay in place. This proves reachability of every A333 d₁…dₖ B. Each k gives |D|^k different integers and alpha = log_Q |D| = 0.7659121589… . The isolated words on a path may themselves be prime. The assertion about stopping concerns the entire integer.
+
+### Distribution in progressions
+
+Write X = Q^k and N = |D|^k. A uniformly sampled integer is cX + b + hS, with h = 10^length(B), b the value of B (zero for the empty word), c = h·val(A333), and S a uniform string of k base-Q digits from D. The sampled integers have size between positive fixed multiples of X. Put f(v) = |D|⁻¹ Σ_{a∈D} exp(2πiav) and F_j(v) = ∏_{0≤i<j} f(Q^i v). The coefficient vector of F_j is uniform on |D|^j distinct integers in [0,Q^j), and its squared Euclidean norm is |D|^(-j).
+
+For every fixed θ < α/2 and every C > 0,
+
+    Σ_{d≤X^θ, (d,10)=1} μ²(d) 3^ω(d) |#{n:d|n} − N/d| ≪_C N (log X)^(-C).
+
+Indeed, additive character orthogonality gives a factor 1/d and nonzero frequencies. Reduce each a/d to lowest denominator t>1. Multiplication by h permutes reduced numerators. The fixed translations have absolute phase one. For t|d, summation over multiples costs at most O((log X)^3·3^ω(t)/t), using Σ_{j≤Y}3^ω(j)/j ≤ Σ τ₃(j)/j ≪ (1+log Y)^3.
+

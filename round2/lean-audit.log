@@ -1,0 +1,6 @@
+Branch.lean:7:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.S_oeis_a401163.Growth.step_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a401163.Branch.fork_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Alphabet.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]

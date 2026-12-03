@@ -1,0 +1,1 @@
+PLAN: Audit the three-hypothesis reduction; search for reusable multi-step fragment substitutions and prefix control via prescribed small factors. Check analytic prime theorems against actual obtainable digit sets.

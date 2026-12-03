@@ -1,0 +1,13 @@
+A401163 delivery, 2026-12-02 UTC
+R1 passed the official checker. The official submit command accepted precisely reductions/oeis-a401163.R1.lean into the fork checkout's batch. The submit workflow released the lease as reduced. A subsequent heartbeat confirmed released. No other problem was claimed.
+The official send command reached the fork and received Internal Server Error, request BB65:B5407:13E2549:1CD8321:6B0FF50D. An earlier non-force push of the single checked file to the user-approved fork main received the same response, request 450D:16ED05:11CD4FF:19BFF90:6B0FF058. No upstream pull request was created.
+The original unmodified proof target was also checked. Its unfilled skeleton was rejected. There is no claimed original solution.
+The certified alphabet, sieve, regular-language proof and Lean amplification source were posted as platform notes. The fixed-divisor sharpening in Prescribed-factors.md is in the local handoff: the already released lease did not accept another note.
+d8acaf2e31586acb067818af4386da08d2475bdb	refs/heads/main
+remote: Internal Server Error        
+remote: Request ID BB65:B5407:13E2549:1CD8321:6B0FF50D        
+remote: Time 2026-12-02T10:38:24Z
+To https://github.com/FEGkkd/open-math-agents.git
+ ! [remote rejected]     470c722fead614f9ea6ad011ad20d6d254e0aebf -> oma/batch-20261202-102949-3d80 (Internal Server Error)
+error: failed to push some refs to 'https://github.com/FEGkkd/open-math-agents.git'
+oma: could not push oma/batch-20261202-102949-3d80 to your fork; run tools/oma.sh send again (your batch is kept)

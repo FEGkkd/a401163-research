@@ -1,0 +1,6 @@
+remote: Internal Server Error        
+remote: Request ID 450D:16ED05:11CD4FF:19BFF90:6B0FF058        
+remote: Time 2026-12-02T10:18:04Z
+To https://github.com/FEGkkd/open-math-agents.git
+ ! [remote rejected] 9f726d2d50b176859050ca1549fc30a5b0e7b335 -> main (Internal Server Error)
+error: failed to push some refs to 'https://github.com/FEGkkd/open-math-agents.git'
