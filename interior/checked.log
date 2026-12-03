@@ -1,0 +1,45 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Prior objects: /home/ubuntu/math/a401163
+BUILD SuffixAtoms
+'A401163.Interior.prime_has_suffix_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.last_prime_covers_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.no_path_to_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.prime_suffix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SuffixLift
+BUILD TerminalRotation
+'A401163.Interior.arbitrarily_rough_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.prime_rotation_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AtomColumn
+interior/AtomColumn.lean:69:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'A401163.Interior.no_pure_step_to_atom_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD InteriorCells
+'A401163.Interior.emit_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.multiply_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.cut_guarded_last_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReachableTails
+BUILD GuardedFamily
+'A401163.Interior.guarded_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.guarded_family_from_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.actual_atom_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.prime_has_suffix_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.last_prime_covers_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.no_path_to_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.prime_suffix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.prepare_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.exposed_iff_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.exposed_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.raw_prefix_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.visible_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.no_pure_step_to_atom_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.prime_rotation_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.rotate_visible_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.extract_visible_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.emit_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.multiply_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.cut_guarded_last_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.guarded_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.guarded_family_from_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Interior.actual_atom_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 19 exported declarations, 7 new modules.
