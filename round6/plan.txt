@@ -1,0 +1,1 @@
+PLAN: Audit the base-ten cyclotomic factorization of the proposed exponent-eleven family, derive the correct cofactor-size obstruction, and explore reachable arithmetic progressions and how much terminal primality they imply. No initial-range verification.

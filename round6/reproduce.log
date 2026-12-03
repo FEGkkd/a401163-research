@@ -1,0 +1,14 @@
+two paths, nine distinct original Step edges
+energy=5576, transfer exponent > 3/10, sieve margins verified exactly
+base-18 and base-11 polynomial identities verified over the integers
+b 18423 r 1000 t 40 energy 5576
+j 234 252 273 301 315 321 325 331 333 336 370 373 424 427 433 477 533 536 552 564 565 574 579 591 616 617 655 657 678 713 714 721 754 757 763 764 774 782 791 797
+transfer lower bound 252.71518196976203 exponent 0.3003289166406799
+'A401163.RoundSix.base18_stage' depends on axioms: [propext, Quot.sound]
+'A401163.RoundSix.base11_stage' depends on axioms: [propext, Quot.sound]
+'A401163.RoundSix.stripped_eleven' depends on axioms: [propext, Quot.sound]
+'A401163.RoundSix.path335511' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSix.path335513' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSix.reachable_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSix.h3_of_prime_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Three sixth-round Lean modules verified.

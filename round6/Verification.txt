@@ -1,0 +1,17 @@
+A401163, round six. Ubuntu directory /home/ubuntu/math/a401163/round6.
+
+bash round6/reproduce.sh --alphabet
+Exit status 0 using the pinned Lean 4.33.1 toolchain and existing upstream definitions.
+Checked modules: BaseFactors.lean, Twin.lean, TwinH3.lean.
+Printed axioms: subsets of propext, Classical.choice, Quot.sound.
+Audit targets include base18_stage, base11_stage, stripped_eleven, path335511, path335513, reachable_pair and h3_of_prime_pairs. The last theorem concludes the actual R2.H3 under an explicitly stated prime-hit assumption.
+The independent trial-division checker verified nine distinct Step edges from 777. Integer coefficient multiplication reproduced both algebraic factorizations. The archived digit alphabet yielded the exact 40-element slice at offset 18423, energy 5576, transfer exponent 0.3003289166406799. No initial prime range was rechecked. Input round2/edges8.bin SHA-256 is 1c46cc263f643e623826f713cd87dd6c0733ded61090584ee481992a7a1c111f.
+
+Independent mathematical review used fresh same-family reviewers (gpt-6-astra). Coverage: the two base factorizations, coprimality, the corrected progression of ell; the true-source quantifiers, dimension-m admission, raw weighted discrepancy and simultaneous square removal; the fixed-modulus comparator, exact Vaughan decomposition and Type I bounds; projection, twisted fourth-moment inequality, product lower bound and suffix-grid normalization. These reviews support paper-level results. The analytic theorems, infinite families and estimates of actual prime hits have not been certified as Lean proofs.
+
+Original target: tools/oma.sh check oeis-a401163
+Exit status 1. Exact output: REJECTED: lint: forbidden: 'sorry'
+The original main is still a proof stub. No complete proof or disproof submitted.
+GitHub preflight: the open PR #184059 changed reductions/oeis-a401163.R1.lean and two other reduction files. It did not change the problem proof file.
+Platform plan 989696. Research notes 993664 (correction), 993668 (progressions), 993672 (Fourier obstruction), 993680 (Type II), 994134 (Lean bridge).
+Release reason missing_lemma. Response {"ok":true}.
