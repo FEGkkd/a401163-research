@@ -14,3 +14,4 @@
 
 核对上游 `main` 的提交 `2ffd6533beae76a78aff3fd1f639e14a638ab2cb` 时，原始陈述已合入，R2 前置归约尚未合入。按平台规则，H1 的单文件证明先保存在研究分支，待该归约合入后才提交子命题。[平台规则](https://lefttosolve.com/join.txt)
 
+[归约提交、平台租约与 GitHub 回执](Publication.md)
