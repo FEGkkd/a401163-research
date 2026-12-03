@@ -1,0 +1,3 @@
+'A401163.RoundEleven.divides_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEleven.signed_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEleven.prime_band_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

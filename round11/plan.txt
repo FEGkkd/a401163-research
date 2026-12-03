@@ -1,0 +1,1 @@
+PLAN round 11. Bound the proper-prime cofactor excess on the actual round-nine cohort. Track additive unit accuracy when pruning, test signed cofactor divisor marginals and a roughness sieve, and check whether the remaining positive-weight factor profiles have the required sign. Only A401163, no orbit or finite-length verification.
