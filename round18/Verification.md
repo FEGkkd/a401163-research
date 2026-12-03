@@ -1,0 +1,11 @@
+# Verification of round eighteen
+
+Research was continued on the owner's Ubuntu host under /home/ubuntu/math/a401163/round18. The preceding R17 manifest was verified before continuing. The dictionary was reused from round2/edges8.bin (SHA-256 1c46cc263f643e623826f713cd87dd6c0733ded61090584ee481992a7a1c111f). No finite endpoint or trajectory search was run.
+
+The Ubuntu Lean kernel accepted six auxiliary declarations in MatchedFiber.lean. Each prints only propext, Classical.choice and Quot.sound. They verify the fraction bounds, the sign of the eight-factor weight, the integral majorant, the strict elementary sieve margin and the rational exponent margins. The analytic prime theorems, distribution of the finite digit product laws as k grows, asymptotic estimates and the switching argument are paper results. They are not declarations proving the original OMA target. The original checker, tools/oma.sh check oeis-a401163, returned exit 1 on the unchanged open skeleton, with "REJECTED: lint: forbidden: 'sorry'". No solution or reduction PR was opened this round.
+
+The integer certificate checkers reindex only the already-certified dictionary and check rational inequalities. The mod-256 and mod-390625 maxima are respectively 13503 and 19; the sum of squared mod-390625 counts is 7915426. The exact arithmetic corner checks in spectrum_bounds.py and five_energy.py concern exponent inequalities and do not assume anything about numerical zeros. Run bash round18/reproduce.sh in the original Ubuntu working tree. The original proof and dependency files were not edited.
+
+Independent mathematical reviews covered the low-projection law, exact top/suffix quantifiers, primitive character restriction and Möbius inversion, the true-digit energy estimates, the unconditional zero-density ranges, signs and normalization of the signed zero sum, the multiplicity of repeated small factors, and the switch obstruction. The later five-adic collision refinement was separately checked against its source certificate and its derivation from the two independent digit laws.
+
+Platform status is recorded in Platform.txt. The three note-*.txt files are ready to post under a live lease. All estimates refer to A401163 only.

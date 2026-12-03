@@ -1,0 +1,10 @@
+'A401163.RoundEighteen.positive_suffix_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.many_top_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.eight_factor_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.tagged_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.sieve_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.exponent_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+modulus=256, maximum=13503, attaining residue=253
+modulus=390625, maximum=19, attaining residue=96723
+modulus=100000000, maximum=1, digit count=1340594, 0.7659 < alpha < 0.77
+all density-bound corners < -0.0012

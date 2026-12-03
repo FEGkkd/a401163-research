@@ -1,0 +1,4 @@
+base proofs/oeis-a401163.lean 500
+base reductions/oeis-a401163.R1.lean 500
+head proofs/oeis-a401163.lean 429
+head reductions/oeis-a401163.R1.lean 429

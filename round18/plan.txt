@@ -1,0 +1,1 @@
+PLAN: Resume A401163 from the verified R17 archive. Work on the genuine R6 endpoints, the conditional cubic loss, and an alternative direct prime test for genuine digits; no finite trajectory reruns.

@@ -1,0 +1,20 @@
+'A401163.RoundEighteen.positive_suffix_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.many_top_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.eight_factor_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.tagged_integrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.sieve_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEighteen.exponent_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+modulus=256, maximum=13503, attaining residue=253
+modulus=390625, maximum=19, attaining residue=96723
+modulus=100000000, maximum=1, digit count=1340594, 0.7659 < alpha < 0.77
+all density-bound corners < -0.0012
+small conductors, supremum: max -763405161/260000000000 < -.0029
+small conductors, second moment: max -123000397/40000000000 < -.0030
+right strip: max -633440387/200000000000 < -.0031
+left strip, reflected: max -4800799/5000000000 < -.00095
+well-balanced conductor, supremum: max -18796549/5000000000 < -.002
+well-balanced conductor, second moment: max -21295799/10000000000 < -.002
+modulus=390625, maximum=19, sum of squares=7915426
+sup: largest corner exponent = -35075799/5000000000 (-0.00701516)
+Cauchy: largest corner exponent = -149770799/10000000000 (-0.01497708)
+left: largest corner exponent = -264923/2000000 (-0.13246150)
