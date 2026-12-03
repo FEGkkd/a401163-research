@@ -1,0 +1,17 @@
+OMA.S_oeis_a401163.main : ∀ (p : ℕ),
+  Nat.Prime p → (∃ m, OMA.S_oeis_a401163.Step p m) → ∃ q, Nat.Prime q ∧ Relation.TransGen OMA.S_oeis_a401163.Step p q
+checked_normalization : OMA.R_oeis_a401163_R2.H1
+original_of_h3 : OMA.R_oeis_a401163_R2.H3 →
+  ∀ (p : ℕ),
+    Nat.Prime p → (∃ m, OMA.S_oeis_a401163.Step p m) → ∃ q, Nat.Prime q ∧ Relation.TransGen OMA.S_oeis_a401163.Step p q
+'A401163.Normalization.checked_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.original_of_h3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.step_iff_factor_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.step_pure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.pure_predecessor_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.small_composition_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.prime_two_steps_to_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.pure_source_uncut_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.one_step_endpoint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.Normalization.three_step_endpoint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: clean build and independent import audit.
