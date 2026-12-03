@@ -1,0 +1,12 @@
+711 {'711': 3379}
+713 {'713': 2331}
+3713 {'3713': 4779, '3|713': 32331, '371|3': 7533}
+3711 -> 31237 prime
+'A401163.RoundEight.freeze_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.cross_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.crossing_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.prime_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.conductor_with_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.optional_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.finish_at_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.whole_prime_of_last' depends on axioms: [propext, Classical.choice, Quot.sound]

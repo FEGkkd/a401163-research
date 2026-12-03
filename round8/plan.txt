@@ -1,0 +1,1 @@
+PLAN R2/H3: analyze literal crossing cuts through the boundary between the smallest two sorted primes in F(n). Test a uniform progress claim, and whether a controllable subfamily gives a certified contraction in prime tokens or a prime endpoint. Reuse round seven certificates and divisor estimates; no initial-prime range scans.

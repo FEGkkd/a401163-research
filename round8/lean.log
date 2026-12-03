@@ -1,0 +1,5 @@
+'A401163.RoundEight.freeze_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.cross_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.crossing_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.prime_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundEight.conductor_with_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
