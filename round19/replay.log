@@ -1,0 +1,12 @@
+round19/PrimeProbe.lean:6:39: warning: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'A401163.RoundNineteen.margin_of_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.deficit_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.nineteen_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.middle_sieve_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.radius_frame_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+python3: can't open file '/home/ubuntu/math/a401163/round19/mixed_energy.py': [Errno 2] No such file or directory

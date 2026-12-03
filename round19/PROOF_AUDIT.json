@@ -1,0 +1,30 @@
+{
+  "audit_skill": "proof-checker",
+  "verdict": "WARN",
+  "reason_code": "partial_results_only",
+  "summary": "Paper arguments and arithmetic certificates reviewed for the documented bounds; no lower bound for calibrated energy and no proof of H3 or the official goal.",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional for analysis; deterministic checks replayed",
+  "audited_input_hashes": {
+    "Mixed-energy.md": "sha256:0ba928604d0547973b9e9ed33f4d61523b67eead325cdc12fffdca452cb684a8",
+    "New-density.md": "sha256:e7ea79ff256355730ae753c359839957c3b4278b15b3175d464a14dc6bda3de0",
+    "Sixty-percent-fibers.md": "sha256:3455efb0b2da2d24b9cc17a2b928cee1832078c2093566fc824860290e03cc33",
+    "Top-average.md": "sha256:b466c3d422f58fc21f99abe1dafeb8174ff9710e710a39e3117692b84d531f47",
+    "Signed-energy.md": "sha256:46fbd345be44a47d5a266006b5cb829c2880f6a21f36814ba7a0fde76aa7998b",
+    "Height-probes.md": "sha256:28d218bcb21e199d2a3fc23020d22da27ec3ecfdb1539f8dd0bd41e76f39e0b7",
+    "Ending-twists.md": "sha256:9e873358148541080d934acc4383c6e9ab7eed3e516d61662d4b2aba15669015",
+    "Log-height-twist-separation.md": "sha256:4ee00fc0cfb73ef285de1ce81fcfa4f022d97264cc30736bc377d9f4690a3a46"
+  },
+  "details": {
+    "checks": [
+      "Uniform vs average top quantifier; gap and plateau probes; support-independent cutoff for the averaged shell",
+      "Original and lifted coefficient normalizations, dictionary collision counts, fixed-modulus density applicability, polygon bounds and rounding slack",
+      "Prefix curvature and separated-frequency bound including aliasing, Fejer energy signs and normalization, shared exact suffix and multiplicity in the P7 sieve",
+      "Fixed-threshold inference vs a lone prime endpoint; no inference from the raw gap diagonal or nonsimultaneous partial-family witnesses"
+    ],
+    "open": [
+      "Positive calibrated energy for some genuine top population at unbounded k",
+      "Equivalently a sufficient fixed deficit at one true top cell, or some different proof of H3"
+    ]
+  }
+}

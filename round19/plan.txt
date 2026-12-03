@@ -1,0 +1,1 @@
+PLAN: Resume A401163 from round 18. Test uniform saturation on genuine leading words and both reachable endings, use the actual digit dictionary and mixed conductor zero sums. No finite trajectory scans.

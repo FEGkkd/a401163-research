@@ -1,0 +1,21 @@
+'A401163.RoundNineteen.margin_of_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.deficit_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.nineteen_percent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.middle_sieve_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNineteen.radius_frame_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+modulo 2^8, squared occupancy sum = 14762666920
+modulo 5^8, squared occupancy sum = 7915426
+real part >= .906: greatest exponent = -0.000887125
+total conductor: 82 polygons; greatest right-half exponent = -0.000521835
+2-part: 26 polygons; greatest right-half exponent = -0.000725917
+5-part: 9 polygons; greatest right-half exponent = -0.003824626
+1,340,594 genuine digits, from 10,092,753 to 99,798,117
+Every normalized nonempty genuine tail lies in [0.1, 0.999].
+Positive-character count: five sector vertices and both density margins verified.
+left strip: -14599/20000000 (-0.00072995)
+per-character deletion: -315962179420305451/650515000000000000000 (-0.000485710828)
+0.39999 to 0.53001: 187 polygons, greatest exponent -0.0252425653
+switch interval 0.184 through 0.224
+0.52999 to 0.60001: 117 polygons, greatest exponent -0.0000148551
+switch interval 0.184 through 0.224
+prefix curvature and both density margins verified by rational arithmetic
