@@ -1,0 +1,16 @@
+A401163 round 17. Ubuntu research and verification, 2026-12-03.
+Handle FEGkkd; only oeis-a401163 leased.
+Open batch #184059 contains the related R1 reduction and no proof of this target.
+Plan 1062887
+Cubic signed criterion 1063789
+Flat calibration 1063790
+Arithmetic spectrum 1063791
+Interior projection 1063793
+Multiplicative obstruction 1063796
+Edge-cell obstruction 1063797
+Masked full-word sieve 1064259
+Power-saving conditional criterion 1064261
+Auxiliary Lean and interval certificate exit 0, nine checked declarations.
+Official tools/oma.sh check oeis-a401163 exit 1, REJECTED: lint: forbidden: 'sorry'.
+No complete proof or reduction submitted this round.
+Release reason missing_lemma, exit 0; server acknowledgement {"ok":true}.

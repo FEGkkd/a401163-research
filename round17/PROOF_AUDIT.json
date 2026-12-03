@@ -1,0 +1,28 @@
+{
+  "task": "oeis-a401163",
+  "round": 17,
+  "status": "partial only",
+  "unknowns": [
+    "favorable actual fraction for ordinary cubic arithmetic",
+    "fixed positive original prime mass",
+    "H3",
+    "OMA.S_oeis_a401163.main"
+  ],
+  "independence": "same-model mathematical reviewers; no external peer review",
+  "checked": [
+    "true distinct ending masses and source-length quantifier",
+    "nonnegative weights for sieve lower/upper comparisons",
+    "full modulus versus reduced denominator",
+    "low moduli relative error is proportional to mask mass",
+    "high moduli error is proportional to sqrt(mask mass)",
+    "fixed tolerance before length limits and relative sieve main error",
+    "rough squareful deletion has fixed power saving",
+    "projected comparison versus genuinely reachable full word",
+    "uniform dyadic length normalization",
+    "sparse favorable fraction implies H3 only",
+    "one-point artificial model not a counterexample",
+    "perturbed and ordinary amplitudes must be distinguished"
+  ],
+  "auxiliary_lean": "CubicBudget.lean",
+  "analytical_certificates": "flat_certificate.py"
+}

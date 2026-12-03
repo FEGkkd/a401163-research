@@ -1,0 +1,23 @@
+'A401163.RoundSeventeen.phase_projector' depends on axioms: [propext]
+'A401163.RoundSeventeen.majorant_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.row_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.perturbed_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.lower_sieve_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.mean_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.ten_factor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.fiber_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeventeen.sparse_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+1 500000000000000 500000000000000
+2 833682020840385 834323683081395
+3 312666655871830 314251546822900
+4 -68416760914940 -66993213288680
+5 -56345856320615 -55765515505885
+6 -9454973078365 -9347025936145
+7 -517644895875 -509535401415
+8 -7371925760 -7190249900
+9 -11635200 -11060750
+10 -7275 3200
+G / scale: 1511606057934185 1515952738464720
+J / scale: -110662149393899 -107772980563031
+scale: 100000000000000
+flat marked five rational bounds: 292820/350550729 73205/48108096
