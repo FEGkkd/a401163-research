@@ -1,0 +1,6 @@
+'A401163.RoundThirteen.three_pair_types' depends on axioms: [propext, Quot.sound]
+'A401163.RoundThirteen.threshold_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundThirteen.unique_word' depends on axioms: [propext]
+'A401163.RoundThirteen.weighted_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundThirteen.homogeneous_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundThirteen.homogeneous_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
