@@ -1,0 +1,14 @@
+DONE: A401163 pure-run reduction paper 1/4.
+# Reduction of A401163 to prime escape from long runs of threes
+
+Write $R_n$ for the decimal integer consisting of $n$ copies of 3. All paths below use the original Step. If a path encounters a prime before its intended endpoint, the original starting prime has already succeeded as long as at least one move was taken.
+
+**Result.** Every eligible initial prime reaches, in positive length, either a prime or some $R_n$ with $n\ge5$. For all $n\ge5$ and $m\ge n+30$, $R_n$ reaches $R_m$. Consequently a sufficient remaining assertion is that arbitrarily long pure runs of threes have a finite path to a prime. This proof does not invoke the previous weighted sieve or its eight-digit certificate. The first assertion is a paper result. The finite absorption rules and the second assertion have separate Lean verification files.
+
+## Reaching a pure prefix
+
+Use the first-round normalization lemma: an eligible prime has a positive-length path to a prime or a word $A333B$, with both outside words concatenations of prime tokens. Its last digit is a unit modulo ten. This last property holds after every move from an eligible prime: the final segment of a unit-ending input is coprime to ten, as are all its prime factors. The primes 2 and 5 have no legal first step. A copy of the earlier normalization argument accompanies this handoff. It uses strict growth, the 27-token pigeonhole principle and an exceptional-zero-tail contradiction.
+
+Use the kernel-checked block insertion from round one with two of its four-digit blocks, 3737 and 7117. For fixed word length $l$, each independent block switch adds 3380 times a power of ten modulo $3^8$. Each switch is an additive generator modulo $3^8$. Adding the option of a switch to a nonempty proper residue set increases its size, since a set invariant under a generator is full. Thus $l\ge3^8-1$ suffices to reach residue zero for the entire number, including its fixed contexts. The resulting number is composite. Factor it as one segment. Its ordered prime factors start with at least eight threes, since it is odd. The remaining digits form a word of prime tokens.
+
+## Absorbing small prime tokens

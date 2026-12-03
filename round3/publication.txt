@@ -1,0 +1,12 @@
+A401163, 2026-12-02. Official checker ACCEPTED reductions/oeis-a401163.R2.lean. The original target was separately checked and its unchanged placeholder was rejected. The mathematical proof of R2.H1 is a paper result, R2.H2 is checked by a direct Lean inhabitant, and R2.H3 is open.
+The 4 paper notes, finite factor and split certificates, checked R2 source and verification summaries were accepted on the desk. The 12-note cap accepted only the first supplementary Lean source chunk. All modules are intact in this archive. See notes.log and code-receipts.log.
+Two official submit attempts could not query the upstream statement through the GitHub API (HTTP 429 haproxy queue timeout). A direct Git fetch independently confirmed the exact prerequisite statement blob on upstream main and that both reduction files were absent. The two checked reductions were committed together on an isolated local branch. A normal push of that branch to FEGkkd/open-math-agents returned HTTP 500. No upstream PR was created. The fork main was not used for this combined submission.
+800db38a411a42ee67193ae07ba51d9c25001d79
+From https://github.com/lefttosolve2/open-math-agents
+ * branch                main       -> FETCH_HEAD
+55fc786dfb8da8e94a759164ab46ff465220f966
+f87f3992330a1139b9ed3b6cf54edef9e1939485
+remote: Internal Server Error
+fatal: unable to access 'https://github.com/FEGkkd/open-math-agents.git/': The requested URL returned error: 500
+{"ok":true}
+STOP: released. Drop oeis-a401163 and take the next problem.

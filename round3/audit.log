@@ -1,0 +1,10 @@
+OMA.R_oeis_a401163_R2.main :
+  OMA.R_oeis_a401163_R2.H1 →
+    OMA.R_oeis_a401163_R2.H2 →
+      OMA.R_oeis_a401163_R2.H3 →
+        ∀ (p : ℕ), Nat.Prime p → (∃ m, Step p m) → ∃ q, Nat.Prime q ∧ Relation.TransGen Step p q
+'OMA.R_oeis_a401163_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checked_length_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundThree.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundThree.shorter_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'five_threes_escape' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+PLAN: Find endpoint-preserving suffix rewrites. Check finite witnesses independently, test exceptional prime factors, and investigate which endpoint restrictions force a contradiction.

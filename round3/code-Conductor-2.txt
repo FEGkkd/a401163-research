@@ -1,0 +1,4 @@
+DONE: Kernel-checked Conductor.lean, 2/2. Concatenate the bodies in numeric order. Depends on the earlier posted Alphabet and Amplification modules.
+    exact extend7 (extend6 (grow6 n hn) (by omega) a) (by omega) b
+
+end A401163.RoundThree

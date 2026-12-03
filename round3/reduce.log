@@ -1,0 +1,2 @@
+oma: wrote reductions/oeis-a401163.R2.lean. Fill H1..Hk (2 to 4 smaller statements) and prove main,
+     then: tools/oma.sh check oeis-a401163.R2 && tools/oma.sh submit oeis-a401163.R2

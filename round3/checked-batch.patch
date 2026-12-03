@@ -1,0 +1,103 @@
+From 800db38a411a42ee67193ae07ba51d9c25001d79 Mon Sep 17 00:00:00 2001
+From: FEGkkd <150658734+FEGkkd@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 19:39:01 +0800
+Subject: [PATCH] [batch] Two checked A401163 reductions
+
+---
+ reductions/oeis-a401163.R1.lean | 42 +++++++++++++++++++++++++++++++++
+ reductions/oeis-a401163.R2.lean | 33 ++++++++++++++++++++++++++
+ 2 files changed, 75 insertions(+)
+ create mode 100644 reductions/oeis-a401163.R1.lean
+ create mode 100644 reductions/oeis-a401163.R2.lean
+
+diff --git a/reductions/oeis-a401163.R1.lean b/reductions/oeis-a401163.R1.lean
+new file mode 100644
+index 000000000..34bbd8ad5
+--- /dev/null
++++ b/reductions/oeis-a401163.R1.lean
+@@ -0,0 +1,42 @@
++import OMAStatements.S_oeis_a401163
++
++-- Reduction oeis-a401163.R1
++-- Credit: @FEGkkd
++namespace OMA.R_oeis_a401163_R1
++
++open OMA.S_oeis_a401163
++
++-- Normalize to a prime or to a state with an independently rewritable 333.
++def H1 : Prop :=
++  ∀ p : ℕ, p.Prime → (∃ m, Step p m) →
++    ∃ x : ℕ, Relation.TransGen Step p x ∧ (x.Prime ∨
++    ∃ A B : List ℕ, (∀ t ∈ A ++ B, Nat.Prime t) ∧
++      Nat.Coprime (val ([3,3,3] ++ (B.map toDigits).flatten)) 10 ∧
++      x = val ((A.map toDigits).flatten ++ [3,3,3] ++ (B.map toDigits).flatten))
++
++-- Grow a run of sevens, then independently replace each triple of sevens.
++def H2 : Prop :=
++  ∀ A B w : List ℕ, (∀ t ∈ A ++ B, Nat.Prime t) →
++    w ≠ [] → (∀ d ∈ w, d = 3737 ∨ d = 7117 ∨ d = 7711) →
++    Relation.TransGen Step
++      (val ((A.map toDigits).flatten ++ [3,3,3] ++ (B.map toDigits).flatten))
++      (val ((A.map toDigits).flatten ++ [3,3,3] ++ (w.map toDigits).flatten ++
++        (B.map toDigits).flatten))
++
++-- Arithmetic question about primes in an explicit language of digit strings.
++def H3 : Prop :=
++  ∀ A B : List ℕ, (∀ t ∈ A ++ B, Nat.Prime t) →
++    Nat.Coprime (val ([3,3,3] ++ (B.map toDigits).flatten)) 10 →
++    ∃ w : List ℕ, w ≠ [] ∧ (∀ d ∈ w, d = 3737 ∨ d = 7117 ∨ d = 7711) ∧
++      Nat.Prime (val ((A.map toDigits).flatten ++ [3,3,3] ++ (w.map toDigits).flatten ++
++        (B.map toDigits).flatten))
++
++theorem main : H1 → H2 → H3 → type_of% @OMA.S_oeis_a401163.main := by
++  intro access expand primes p hp hm
++  obtain ⟨x, path, hx⟩ := access p hp hm
++  rcases hx with hprime | ⟨A, B, tokens, unit, rfl⟩
++  · exact ⟨x, hprime, path⟩
++  · obtain ⟨w, nonempty, alphabet, hq⟩ := primes A B tokens unit
++    exact ⟨_, hq, path.trans (expand A B w tokens nonempty alphabet)⟩
++
++end OMA.R_oeis_a401163_R1
+\ No newline at end of file
+diff --git a/reductions/oeis-a401163.R2.lean b/reductions/oeis-a401163.R2.lean
+new file mode 100644
+index 000000000..2b6314c61
+--- /dev/null
++++ b/reductions/oeis-a401163.R2.lean
+@@ -0,0 +1,33 @@
++import OMAStatements.S_oeis_a401163
++
++-- Reduction oeis-a401163.R2
++-- Credit: @FEGkkd
++namespace OMA.R_oeis_a401163_R2
++
++open OMA.S_oeis_a401163
++
++/-- Normalize each eligible starting prime to a prime or a pure run of at least five threes. -/
++def H1 : Prop :=
++  ∀ p : ℕ, p.Prime → (∃ m, Step p m) →
++    ∃ x : ℕ, Relation.TransGen Step p x ∧
++      (x.Prime ∨ ∃ n : ℕ, 5 ≤ n ∧ x = val (List.replicate n 3))
++
++/-- A pure run can reach every sufficiently longer pure run. -/
++def H2 : Prop :=
++  ∀ n m : ℕ, 5 ≤ n → n + 30 ≤ m →
++    Relation.TransGen Step (val (List.replicate n 3)) (val (List.replicate m 3))
++
++/-- Arbitrarily long pure runs admit a positive-length path to a prime. -/
++def H3 : Prop :=
++  ∀ N : ℕ, ∃ k q : ℕ, N ≤ k ∧ q.Prime ∧
++    Relation.TransGen Step (val (List.replicate k 3)) q
++
++theorem main : H1 → H2 → H3 → type_of% @OMA.S_oeis_a401163.main := by
++  intro normalize grow escape p hp hstep
++  obtain ⟨x, hx, hnormal⟩ := normalize p hp hstep
++  rcases hnormal with hprime | ⟨n, hn, rfl⟩
++  · exact ⟨x, hprime, hx⟩
++  · obtain ⟨k, q, hk, hq, hpath⟩ := escape (n + 30)
++    exact ⟨q, hq, (hx.trans (grow n k hn hk)).trans hpath⟩
++
++end OMA.R_oeis_a401163_R2
+-- 
+2.43.0
+

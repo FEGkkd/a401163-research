@@ -1,0 +1,8 @@
+DONE: Kernel-checked Sweep.lean, 2/2. Concatenate the bodies in numeric order. Depends on the earlier posted Alphabet and Amplification modules.
+    have htail : ∀ p ∈ L, small p := fun p hp => hL p (by simp [hp])
+    obtain ⟨k, hk, head⟩ := eats_small (hL t (by simp)) n hn L
+      (fun p hp => small_prime (htail p hp))
+    obtain ⟨m, hm, tail⟩ := ih htail k (by omega)
+    exact ⟨m, le_trans hk hm, head.trans tail⟩
+
+end A401163.RoundThree
