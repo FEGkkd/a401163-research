@@ -1,0 +1,1 @@
+PLAN round 10: work only on the single-prime first moment over the round-nine aligned, primorial-presieved reachable tails. Match the candidate denominator above and below, estimate column dependence, and separate the true prime mass from the proper-factor contribution without assuming prime equidistribution in the digit set. No initial-prime or orbit interval scan.

@@ -1,0 +1,3 @@
+'A401163.RoundTen.h3_of_single_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundTen.rep_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundTen.marked_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

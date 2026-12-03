@@ -1,0 +1,11 @@
+Problem oeis-a401163. Handle FEGkkd. Targeted live lease, no other problem requested.
+1008674  Plan for the single-prime count
+1010036  Two-sided candidate count, actual-row second moment and Lean threshold
+1010037  All-k Vaughan single-prime formula and proper-factor cancellation
+1010038  Presieved genuine prime comparator in every boundary cell on good scales
+1010039  Genuine versus comparison proper-factor excess per cell and globally
+1010040  Small-cofactor pruning in the proper-factor excess
+1010054  Explicit flat prime layers for all reduced cofactors through X^.02
+All seven desk responses were ok=true.
+Two-module kernel replay exit 0. Official original check exit 1 (existing placeholder).
+Release reason missing_lemma, exit 0, response {"ok":true}.
