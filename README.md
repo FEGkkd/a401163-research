@@ -1,3 +1,6 @@
+- [Final research report](FINAL-RESEARCH-REPORT.md) indexes all 22 rounds.
+- [Reproduction and submission status](final/VERIFICATION-AND-STATUS.md) links the checked single-file proofs and their records.
+
 # A401163 研究档案
 
 **2026-12-03 结构定理更新。** R2.H1 已通过平台原版检查器的本地核验。Lean 已证明 H3 足以推出原题，并给出纯 3 起点一至三步可达终点的计数上界。[证明、回执与逆向研究](normalization/README.md)
