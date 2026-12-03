@@ -77,3 +77,15 @@
 5. N. M. Timofeev, *Distribution in the mean of arithmetic functions in short intervals in progressions*。[原文](https://m.math-net.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=1297&wshow=paper)
 6. Greg Martin, *Uniform bounds for the least almost-prime primitive root*, §3。[原文](https://personal.math.ubc.ca/~gerg/papers/downloads/UBLAPPR.pdf)
 7. 各轮对线性筛、零点密度、光滑模数、限制数字和短区间分布的具体文献及适用范围保留在原研究笔记和 [逐文件引文索引](final/REFERENCES.tsv)。
+
+## 正式投稿结账
+
+- **本地官方检查通过** [R2](final/official/checks/R2.json)、[R2.H1](final/official/checks/H1.json)、[R2.H2](final/official/checks/H2.json)。历史 [R1 回执](reduction-verdict.json) 亦通过。
+- **本次新 PR** 无。R2 在官方工具的本地待发送批次中，GitHub 分支发布失败，单文件补丁已归档。
+- **已合并** 原始陈述。上游快照中 R1、R2 与原题证明均未合并。
+- **等待** [#184059](https://github.com/lefttosolve2/open-math-agents/pull/184059) 是他人的 R1 批次。R2 待完成分支发布。R2.H1、R2.H2 等待 R2 合入后再投。
+- **笔记** 最终英文研究笔记 **1102812** 已被平台接受。[全文](final/FINAL-NOTE.txt)
+- **完整公开归档** [FEGkkd/a401163-research](https://github.com/FEGkkd/a401163-research)。
+- **数学状态** A401163 尚未解决，R2.H1、H2 形式化完成，H3 仍开放。
+
+具体上游快照、投稿工具结果和历史 PR 见 [投稿结账](final/CLOSING-RECEIPTS.md)。
