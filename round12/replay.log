@@ -1,0 +1,5 @@
+'A401163.RoundTwelve.distinct_band_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundTwelve.edge_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundTwelve.discarded_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundTwelve.factorial_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundTwelve.prime_mean_of_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

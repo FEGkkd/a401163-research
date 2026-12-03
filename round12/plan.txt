@@ -1,0 +1,1 @@
+Round 12, A401163 only. Keep round 11 true tails and adjacent columns. Estimate simultaneous four-prime band incidences, the effect of discarding their rows on the genuine prime count, and what the shift can distinguish on one common flat pair. Check the resolution in column spacing required for a first-moment consequence. No finite-length orbit or primality surveys.
