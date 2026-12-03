@@ -1,0 +1,11 @@
+round9/Aligned.lean:52:26: warning: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [word_cons, show word [] = [] by rfl, List.append_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'A401163.RoundNine.seven_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNine.largest_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNine.close_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundNine.h3_of_seven_columns' depends on axioms: [propext, Classical.choice, Quot.sound]

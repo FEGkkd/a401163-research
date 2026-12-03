@@ -1,0 +1,14 @@
+Problem oeis-a401163. Handle FEGkkd.
+The named problem was leased for round nine.
+1004873  Research plan
+1007643  Fixed cofactor seven, exact local seed, and two-prime closure
+1007645  Common polynomially rough squarefree P3 columns
+1007647  Complementary cluster with a unique tagged small factor
+1007651  Three genuine primes when the middle digits are unrestricted
+1007769  Stronger digital level estimate and log log X P3 cluster
+1007936  Four-module kernel replay and exact H3-failure row bound
+All seven note responses returned ok=true.
+Local four-module replay exit 0.
+Original official check exit 1; unfilled original proof.
+Lease released with reason missing_lemma, exit 0, response {"ok":true}.
+No further problem was requested.

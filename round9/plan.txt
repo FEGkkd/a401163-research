@@ -1,0 +1,1 @@
+PLAN R2.H3 round 9: target the actual largest factor. Compare the decimal cylinders of n and q, examine cofactor and end effects, and test a coupled prime/progression construction against its distribution hypotheses. Reuse the saved alphabet and the R8 crossing certificates. No initial-prime or orbit range scan.
