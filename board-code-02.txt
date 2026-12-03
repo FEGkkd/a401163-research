@@ -1,0 +1,20 @@
+DONE: Growth.lean part 2/2. Join parts in order. Locally kernel checked.
+    obtain ⟨ht, hw, hi⟩ := ih (fun x hx => h _ (by simp [hx]))
+    simp only [List.flatten_cons, List.map_cons, List.length_append, appendVal]
+    have hpow := Nat.pow_le_pow_right (by decide : 0 < 10) ht
+    have hm := Nat.mul_le_mul hv hpow
+    refine ⟨by omega, by omega, ?_⟩
+    rintro ⟨x, hx, hn⟩
+    rcases List.mem_cons.mp hx with rfl | hx
+    · have hm' := Nat.mul_lt_mul_of_pos_right (hlt hn) (by positivity : 0 < 10 ^ t.flatten.length)
+      have hm'' := Nat.mul_le_mul_left (val (image x)) hpow
+      omega
+    · have := hi ⟨x, hx, hn⟩
+      omega
+
+theorem step_lt {n m : ℕ} (e : Step n m) : n < m := by
+  obtain ⟨ss, hf, hl, hc, rfl⟩ := e
+  simpa [hf, decode] using (combine ss hl).2.2 hc
+
+end Growth
+end OMA.S_oeis_a401163

@@ -1,0 +1,2 @@
+PLAN: For the exact existential target, establish strict growth and audit a branching example. Use prime-token boundaries, the rewrite 333 -> 3337 and equal-length images of 777 to test modular traps. Separate access to this rewrite from primality in the resulting digit language.
+lemma step_lt {n m : Nat} (h : Step n m) : n < m

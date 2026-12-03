@@ -1,0 +1,8 @@
+Alphabet.lean:105:29: warning: This simp argument is unused:
+  List.singleton_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [word_cons, seven, word_append, threes, List.append_assoc, List.cons_append,
+    List.nil_append] at e1 e2 e3 e4 ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

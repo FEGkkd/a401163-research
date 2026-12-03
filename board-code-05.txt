@@ -1,0 +1,70 @@
+DONE: Alphabet.lean part 1/2. Join parts in order. Locally kernel checked.
+import Reduction
+set_option maxRecDepth 16000
+set_option maxHeartbeats 2000000
+open OMA.S_oeis_a401163
+namespace Alphabet
+def word (l : List ℕ) := (l.map toDigits).flatten
+@[simp] lemma word_append (a b : List ℕ) : word (a++b) = word a ++ word b := by simp [word]
+@[simp] lemma word_cons (a : ℕ) (b : List ℕ) : word (a::b) = toDigits a ++ word b := rfl
+lemma decode (n : ℕ) : val (toDigits n) = n := by simp [val,toDigits,Nat.ofDigits_digits]
+lemma canonical (l : List ℕ) : toDigits (val (word l)) = word l := by
+  induction l with
+  | nil => decide
+  | cons a t ih =>
+    rw [word_cons, ← ih]
+    generalize val (word t) = b
+    unfold val toDigits
+    simp only [List.reverse_append,List.reverse_reverse,Nat.ofDigits_digits_append_digits]
+    rw [← Nat.digits_append_digits (by decide : 0 < 10), List.reverse_append]
+lemma legal {n : ℕ} (hn : 2 ≤ n) : LegalSeg (toDigits n) := by
+  have h : Nat.digits 10 n ≠ [] := Nat.digits_ne_nil_iff_ne_zero.mpr (by omega)
+  refine ⟨by simpa [toDigits] using h, ?_, by rw [decode]; omega⟩
+  simp only [toDigits,List.head?_reverse,List.getLast?_eq_some_getLast h,ne_eq,Option.some.injEq]
+  exact Nat.getLast_digit_ne_zero _ (by omega)
+lemma keep (l : List ℕ) (h : ∀ n ∈ l, Nat.Prime n) :
+    ((l.map toDigits).map image).flatten = word l := by
+  induction l with
+  | nil => rfl
+  | cons a t ih =>
+    have hp := h a (by simp)
+    simp only [List.map_cons,List.flatten_cons,word_cons]
+    rw [ih (fun n hn => h n (by simp [hn]))]
+    simp [image,decode,hp]
+
+lemma local_move (A C B : List ℕ) (h : ∀ x ∈ A++B, Nat.Prime x)
+    (hc : ∀ x ∈ C, 2 ≤ x) (hn : ∃ x ∈ C, ¬Nat.Prime x) :
+    Step (val (word A ++ word C ++ word B))
+      (val (word A ++ ((C.map toDigits).map image).flatten ++ word B)) := by
+  let ss := (A ++ C ++ B).map toDigits
+  refine ⟨ss, ?_, ?_, ?_, ?_⟩
+  · change word (A++C++B) = _
+    simpa only [word_append] using (canonical (A++C++B)).symm
+  · intro s hs
+    obtain ⟨n,hn,rfl⟩ := List.mem_map.mp hs
+    simp only [List.mem_append] at hn
+    rcases hn with (ha|hc')|hb
+    · exact legal (h n (by simp [ha])).two_le
+    · exact legal (hc n hc')
+    · exact legal (h n (by simp [hb])).two_le
+  · obtain ⟨n,hn,hp⟩ := hn
+    exact ⟨toDigits n, List.mem_map.mpr ⟨n,by simp [hn],rfl⟩, by simpa [decode] using hp⟩
+  · simp only [ss,List.map_append,List.flatten_append]
+    rw [keep A (fun n hn => h n (by simp [hn])), keep B (fun n hn => h n (by simp [hn]))]
+
+def alphabet (d : ℕ) := d=3737 ∨ d=7117 ∨ d=7711
+def tokens (d : ℕ) := if d=3737 then [3,7,37] else if d=7117 then [7,11,7] else [7,7,11]
+lemma tokens_ok {d : ℕ} (h : alphabet d) : word (tokens d) = toDigits d ∧ ∀ x ∈ tokens d, Nat.Prime x := by
+  rcases h with rfl|rfl|rfl <;> decide +kernel
+
+lemma pump (A B : List ℕ) (h : ∀ x ∈ A++B, Nat.Prime x) :
+    Step (val (word A ++ [3,3,3] ++ word B)) (val (word A ++ [3,3,3,7] ++ word B)) := by
+  have h' := local_move A [333] B h (by decide +kernel) ⟨333,by decide,by decide⟩
+  rw [show word [333] = [3,3,3] by decide +kernel, show (([333].map toDigits).map image).flatten = [3,3,3,7] by decide +kernel] at h'
+  exact h'
+
+lemma switch (A B : List ℕ) (d : ℕ) (h : ∀ x ∈ A++B, Nat.Prime x) (hd : alphabet d) :
+    Step (val (word A ++ [7,7,7] ++ word B)) (val (word A ++ toDigits d ++ word B)) := by
+  rcases hd with rfl|rfl|rfl
+  · rw [← show word [777] = [7,7,7] by decide +kernel, ← show (([777].map toDigits).map image).flatten = toDigits 3737 by decide +kernel]
+    exact local_move A [777] B h (by decide +kernel) ⟨777,by decide,by decide⟩

@@ -1,0 +1,247 @@
+Prime Reincarnation: A Classification System for Primes Based on Digit Splitting and Prime Factorization
+Author: Li Jingtao        Affiliation: Independent Researcher
+
+Abstract
+This paper proposes an iterative splitting process for prime numbers, termed “prime reincarnation.” The process
+splits the decimal representation of a prime into segments, factorizes composite segments into prime factors, and
+concatenates the resulting primes in ascending order within each segment while preserving the original segment
+order. If the concatenated number is not prime, the process continues; otherwise, it terminates. We define a
+classification system (Immortal, Human, Animal, Flora, Mixed) and perform statistical analysis on the first 1500 primes(2
+to 12503). Results show: 65 immortal primes; over half of primes reincarnate in one step; the number of steps is
+bounded, averaging about 1.4; different starting primes converge to a small number of endpoints; and some primes
+can reach dozens of distinct endpoints. This system reveals a new structure of primes under the combined operation
+of digit splitting and prime factorization.
+
+Keywords: Prime reincarnation; digit splitting; prime factorization; iterative process; prime classification; immortal
+primes; block tracking; reincarnation mark
+
+1. Introduction
+Prime numbers are among the most fundamental objects in number theory. Around prime distribution, prime
+generation, and prime factorization, mathematicians have accumulated rich tools and theories. On this basis, research
+on combinatorial operations and iterative transformations of primes has also produced many interesting results, such
+as the Home Primes process and Conway’s prime factor concatenation iteration.
+This paper proposes a new iterative process. Given a prime, split its decimal digits into segments (each segment
+cannot be a single 1, and cannot have leading zeros), factorize composite segments into prime factors, and
+concatenate all resulting primes in ascending order within each segment while preserving the original segment order.
+If the new number is prime, terminate; otherwise, continue splitting.
+This process differs from existing prime iteration rules in three key aspects:
+     1. The splitting method is freely enumerated; the same prime may have multiple splitting paths.
+     2. Composite numbers are factorized into prime factors, while primes themselves are retained.
+     3. Concatenation preserves the relative order of segments without permutation.
+Through this process, we observe rich classification structures and convergence phenomena, which are systematically
+described and statistically analyzed in this paper.
+
+2. Rules and Definitions
+Rule 1 (Object of Splitting) Only prime numbers undergo reincarnation splitting. The splitting targets the decimal
+representation of a prime, dividing it into segments; each segment can be a single digit or a combination of
+consecutive digits.
+Rule 2 (Splitting Restriction) Each segment cannot be a single digit 1 (i.e., the segment value cannot equal 1), nor
+can it start with digit 0 (i.e., the segment has no leading zero as a decimal number). The digit 1 must be merged with
+the preceding digits or the following digits into one segment.
+Rule 3 (Factorization of Composites) If a segment obtained from splitting is composite, it is factorized into prime
+factors, and the prime factors of the same composite are arranged in ascending order.
+Rule 4 (Concatenation and Termination) Concatenate the primes obtained from splitting in the original segment
+order to form a new number. If the new number is prime, terminate; otherwise, continue splitting.
+Rule 5 (Immortal) If a prime has no legal split (i.e., no segment in any legal split is composite), it is called immortal.
+Rule 6 (Human) If a prime has a legal split such that the concatenated new number is prime (i.e., the shortest step
+count is 1), it is called human.
+Rule 7 (Animal) If the shortest step count of a prime is greater than 1, and after block tracking on all shortest paths,
+every path retains at least one prime block from the first split (existing as an independent, position-invariant digit
+fragment), it is called animal.
+Rule 8 (Flora) If the shortest step count of a prime is greater than 1, and after block tracking on all shortest paths,
+every path loses all prime blocks from the first split, it is called flora.
+Rule 9 (Mixed) If the shortest step count of a prime is greater than 1, and among all shortest paths, some retain
+prime blocks from the first split (animal) while others lose them (flora), it is labeled as mixed (animal, flora).
+Definition 1 (Prime Block) In the first split, if a segment is itself prime and has not been factorized, it serves as a
+“prime block.” The start and end positions of this block in the concatenated new number are recorded.
+Definition 2 (Block Tracking) In each subsequent split, if a prime block appears as a complete fragment, maintains
+its position, and is not factorized, the block survives; if it is factorized, merged, or shifted, the block is permanently
+lost.
+Definition 3 (Reincarnation Convergence) If multiple distinct starting primes eventually reach the same endpoint
+prime, that endpoint is called a convergence endpoint.
+Definition 4 (Multi-Endpoint) If the same starting prime reaches multiple distinct endpoint primes through different
+shortest paths, it is said to have the multi-endpoint phenomenon.
+
+3. Classification System
+Name                        Definition
+Immortal                    A prime with no legal split
+Human                       A prime with shortest step count 1
+                            Shortest step count >1, and all shortest paths retain at least one prime block from
+Animal
+                            the first split
+Flora                       Shortest step count >1, and all shortest paths lose all prime blocks from the first split
+                            Shortest step count >1, and different shortest paths exhibit animal and flora
+Mixed
+                            respectively
+Reincarnation
+                            Multiple starting primes reach the same endpoint
+Convergence
+Reincarnation Mark          A prime block retained in subsequent paths from the first split
+Multi-Endpoint              The same starting prime reaches multiple distinct endpoints
+
+
+4. Computation Method
+For each prime p, breadth-first search (BFS) is used to enumerate all splitting paths, taking the shortest step count. If
+multiple shortest paths of equal length exist, all are recorded. Block tracking is performed on each shortest path to
+determine animal, flora, or mixed.
+Block tracking rule: In the first split, if a segment is itself prime and has not been factorized, the prime block is assigned
+an identifier; in each subsequent step, if the block appears as a complete fragment, maintains its position, and is not
+factorized, the identifier survives; if it is factorized, merged, or shifted, the identifier is permanently lost. If a surviving
+identifier remains at the endpoint, it is animal; otherwise, it is flora.
+
+5. Statistical Results
+The following data are based on the first 1500 primes.
+5.1 Five-Class Distribution (Total)
+Type                                                              Count              Percentage
+Immortal                                                          65                 4.33%
+Human                                                             809                53.93%
+Animal                                                            62                 4.13%
+Flora                                                             214                14.27%
+Mixed (Animal, Flora)                                          350                 23.33%
+5.2 Five-Class Distribution (by Interval)
+Interval          Immortal         Human                   Animal          Flora            Mixed
+1–500             55 (11.00%)      229 (45.80%)            21 (4.20%)      95 (19.00%)      100 (20.00%)
+501–1000          7 (1.40%)        294 (58.80%)            17 (3.40%)      55 (11.00%)      127 (25.40%)
+1001–1500         3 (0.60%)        286 (57.31%)            24 (4.81%)      64 (12.83%)      123 (24.65%)
+5.3 Step Count Distribution
+Steps                                       Count                       Percentage
+0 (Immortal)                                65                          4.33%
+1                                           809                         53.93%
+2                                           574                         38.27%
+3                                           50                          3.33%
+4                                           1                           0.07%
+5                                           1                           0.07%
+Step Count vs. Digit Length
+Digits                     Count                    Average Steps
+1                          4                        0.00
+2                          21                       0.67
+3                          143                      1.41
+4                          1061                     1.43
+5                          271                      1.42
+5.4 Reincarnation Convergence
+A total of 1160 endpoints are reached by at least 2 starting primes. Endpoints reached by the most starting primes
+are as follows:
+Endpoint                                        Reach Count
+223337                                          11
+2222333                                         11
+2233337                                         11
+523333                                          10
+22233311                                        9
+222379                                          8
+222337                                          8
+237137                                          8
+55333                                           8
+73331                                           8
+5.5 Total Number of Distinct Endpoints
+Item                                                                                                Value
+Total distinct endpoints                                                                            5482
+Starting primes with endpoints (deduplicated)                                                       1435
+Endpoints reached by exactly 1 starting prime                                                       4322
+Convergence endpoints (≥2)                                                                          1160
+5.6 Multi-Endpoint Phenomenon
+A total of 827 starting primes reach multiple distinct endpoints. Among them, prime 8887 reaches 106 endpoints,
+prime 10889 reaches 97 endpoints, prime 8969 reaches 96 endpoints, prime 9091 reaches 78 endpoints, and prime
+4889 reaches 76 endpoints.
+Distribution of starting prime digit lengths: 1 for 2-digit, 49 for 3-digit, 606 for 4-digit, 171 for 5-digit.
+Type distribution of multi-endpoint primes: Among multi-endpoint primes, flora dominates. For example, among
+the top 5 primes by endpoint count, 4 are flora and 1 is animal. This suggests a negative correlation between path
+diversity and the retention of reincarnation marks: more paths make it harder to retain marks.
+5.7 Reach Count Distribution of Convergence Endpoints
+Reach Count                      Number of Endpoints                                     Percentage
+2                                795                                                     68.53%
+3                                209                                                     18.02%
+4                                90                                                      7.76%
+5                                38                                                      3.28%
+6                                14                                                      1.21%
+7                                4                                                       0.34%
+8                                5                                                       0.43%
+9                                1                                                       0.09%
+10                               1                                                       0.09%
+11                               3                                                       0.26%
+This distribution exhibits a significant long-tail characteristic, consistent with scale-free networks in complex network
+theory.
+
+6. Provable Propositions
+Proposition 1 (Characterization of Immortal) A prime p is immortal if and only if no segment in any legal split of p
+is composite.
+Proof: “Can be split” means there exists a legal split such that at least one segment is composite, since only composite
+segments can be factorized into prime factors, thereby producing a new number. If no segment in any legal split is
+composite, then no segment can be factorized, and the concatenated result can only be p itself; the process cannot
+proceed. Conversely, if there exists a legal split containing a composite segment, that segment can be factorized, and
+the concatenated new number differs from p ; the process can continue. ◻
+Proposition 2 (Complete List of Two-Digit Immortal Primes) Among two-digit primes, the immortal primes are
+exactly: 11, 13, 17, 19, 23, 31, 37, 41, 53, 61, 71, 73.
+Proof: There are 21 two-digit primes. For any two-digit prime p, the only legal splits are: the whole as one segment,
+or two individual digits as separate segments. If split into two individual digits, each digit is a segment. The digit 1
+cannot be a segment alone, so if the number contains 1, this split is invalid and only the whole split is possible; since
+the whole is prime, there is no composite segment, so it is immortal. If it does not contain 1, both digits can be
+separate segments. If either digit belongs to {4,6,8,9}, that digit is composite and can be factorized, so it is not immortal.
+Therefore, immortal numbers must not contain {4,6,8,9}, i.e., both digits come from {2,3,5,7}. Among two-digit primes
+with digits from {2,3,5,7}: 23, 37, 53, 73. These four are immortal. Two-digit primes containing 1 are: 11, 13, 17, 19, 31,
+41, 61, 71. Since 1 cannot be alone, they can only be split as a whole, so they are also immortal. Hence there are
+4+8=12 immortal two-digit primes. ◻
+Proposition 3 (Primality of Reincarnation Endpoint) If the reincarnation process of any prime terminates, the
+terminal number must be prime.
+Proof: According to Rule 4, the termination condition of the reincarnation process is precisely “the concatenated new
+number is prime.” Therefore, if the process terminates, the terminal number must be prime. ◻\square
+Proposition 4 (Sufficient Condition for One-Step Reincarnation) If a prime p has a legal split such that exactly one
+segment is composite and all other segments are prime, and the concatenation of the factorized composite segment
+with the other prime segments yields a prime, then p is classified as “human.”
+Proof: According to Rule 6, “human” is defined as a prime that yields a prime upon the first split. The above condition
+exactly describes the case where a single split yields a prime. ◻
+Observation (Path Dependence of Mixed Type) The different shortest paths of prime 431 are judged by the program
+as animal and flora respectively, indicating that the classification of animal/flora is path-dependent. This provides an
+instance for the existence of the mixed type.
+
+7. Conjectures
+Conjecture 1 (Termination of Reincarnation) Every prime eventually reaches a prime.
+Conjecture 2 (Boundedness of Step Count) There exists a constant C such that the reincarnation step count of any
+prime does not exceed C . According to the first 1500 primes, the maximum step count is 5, and the average step
+count stabilizes around 1.4.
+Conjecture 3 (Attractor Structure) Convergence endpoints tend to be composed of small prime digits (2, 3, 5, 7),
+but endpoints containing digit 1 also exist.
+
+8. Conclusion
+This paper proposes a new iterative process called prime reincarnation, defines a complete classification system, and
+performs statistical analysis on the first 1500 primes. The system reveals a new structure of primes under the combined
+operation of digit splitting and prime factorization, with potential for further research. Key findings include: 65
+immortal primes; reincarnation converges quickly and is bounded, averaging about 1.4 steps; strong convergence
+with 1160 endpoints reached by at least 2 starting primes; significant multi-endpoint phenomenon, reaching up to
+106 endpoints; and flora dominance among multi-endpoint primes.
+
+References
+[1] J. H. Conway, R. K. Guy, The Book of Numbers, Springer, 1996.
+[2] OEIS Foundation Inc., The On-Line Encyclopedia of Integer Sequences, 2024. Sequences A037274,A080670,
+A195264.
+[3] J. Davis, A counterexample to the prime climbing conjecture, 2017.
+[4] A.-L. Barabási, R. Albert. Emergence of scaling in random networks. Science, 1999, 286(5439): 509–512.
+
+Appendix A: Complete List of Immortal Primes (on the first 1500 primes)
+2, 3, 5, 7, 11, 13, 17, 19, 23, 31, 37, 41, 53, 61, 71, 73, 101, 113, 131, 137, 151, 173, 181, 191, 193, 197, 211, 241, 271,
+311, 313, 317, 331, 373, 401, 541, 571, 601, 701, 761, 1171, 1201, 1301, 1361, 1373, 1601, 1741, 1801, 1901, 1913,
+1931, 1973, 2311, 3001, 3137, 3701, 3761, 4001, 5101, 5701, 7001, 7331, 9001, 11311, 11701
+(65 primes in total)
+
+Appendix B: Top 20 Convergence Endpoints (on the first 1500 primes)
+Rank Endpoint      Reach Count Starting Primes
+1     223337       11              [269, 439, 1087, 1297, 2633, 2663, 3637, 4363, 4397, 4663, 4937]
+2     2222333      11              [487, 1627, 1669, 1693, 2963, 4129, 4363, 4493, 8293, 8929, 8963]
+3     2233337      11              [499, 2543, 3697, 4327, 4567, 4817, 4999, 5897, 8737, 10837, 12277]
+4     523333       10              [1459, 2543, 5189, 5281, 5639, 5693, 11353, 11527, 11593, 11953]
+5     22233311     9               [881, 1613, 1697, 8297, 8933, 9239, 9293, 11161, 11633]
+6     222379       8               [487, 1621, 1637, 1847, 2837, 4421, 4679, 8237]
+7     222337       8               [727, 863, 2437, 4297, 4621, 4637, 8111, 9221]
+8     237137       8               [821, 2837, 4421, 4481, 4721, 5237, 6917, 6959]
+9     55333        8               [1069, 1093, 2539, 2593, 2659, 2953, 5527, 10333]
+10   73331      8   [1867, 2153, 2351, 2917, 6317, 7121, 7393, 7993]
+11   33377      7   [937, 2749, 2777, 2917, 3637, 9349, 9377]
+12   2222377    7   [967, 3217, 4877, 5647, 5927, 8677, 8747]
+13   2223713    7   [1123, 2083, 4523, 4691, 8219, 8273, 8429]
+14   223313     7   [1823, 2719, 3613, 4339, 4639, 4933, 5813]
+15   21123313   6   [167, 7213, 8117, 9239, 11161, 11633]
+16   211333     6   [269, 439, 2239, 2269, 2293, 2633]
+17   22222223   6   [383, 643, 1223, 1283, 4483, 8443]
+18   23313197   6   [487, 1621, 1637, 1847, 2837, 4421]
+19   2233373    6   [499, 2543, 4327, 4703, 6581, 12157]
+20   222333337 6    [769, 1619, 8243, 8681, 8867, 9281]
+

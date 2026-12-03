@@ -1,0 +1,1 @@
+'OMA.S_oeis_a401163.Growth.step_lt' depends on axioms: [propext, Classical.choice, Quot.sound]

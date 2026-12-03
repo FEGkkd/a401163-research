@@ -1,0 +1,75 @@
+DONE: Alphabet.lean part 2/2. Join parts in order. Locally kernel checked.
+  · rw [← show word [77,7] = [7,7,7] by decide +kernel, ← show (([77,7].map toDigits).map image).flatten = toDigits 7117 by decide +kernel]
+    exact local_move A [77,7] B h (by decide +kernel) ⟨77,by decide,by decide⟩
+  · rw [← show word [7,77] = [7,7,7] by decide +kernel, ← show (([7,77].map toDigits).map image).flatten = toDigits 7711 by decide +kernel]
+    exact local_move A [7,77] B h (by decide +kernel) ⟨77,by decide,by decide⟩
+
+lemma insert_block (A B : List ℕ) (d : ℕ) (h : ∀ x ∈ A++B, Nat.Prime x) (hd : alphabet d) :
+    Relation.TransGen Step (val (word A ++ [3,3,3] ++ word B))
+      (val (word A ++ [3,3,3] ++ toDigits d ++ word B)) := by
+  have h7 : Nat.Prime 7 := by decide
+  have h3 : Nat.Prime 3 := by decide
+  have e1 := pump A B h
+  have e2 := pump A (7::B) (by simpa [List.mem_append, or_assoc, h7] using
+    (show ∀ x, x ∈ A ∨ x = 7 ∨ x ∈ B → Nat.Prime x from by
+      intro x hx; rcases hx with ha | rfl | hb
+      · exact h _ (by simp [ha])
+      · exact h7
+      · exact h _ (by simp [hb])))
+  have hctx : ∀ x ∈ A ++ (7::7::B), Nat.Prime x := by
+    intro x hx
+    simp only [List.mem_append, List.mem_cons] at hx
+    rcases hx with ha | rfl | rfl | hb
+    · exact h _ (by simp [ha])
+    · exact h7
+    · exact h7
+    · exact h _ (by simp [hb])
+  have e3 := pump A (7::7::B) hctx
+  have e4 := switch (A++[3,3,3]) B d (by
+    intro x hx
+    simp only [List.mem_append,List.mem_cons,List.not_mem_nil,or_false,or_self] at hx
+    rcases hx with (ha | rfl) | hb
+    · exact h _ (by simp [ha])
+    · exact h3
+    · exact h _ (by simp [hb])) hd
+  have seven : toDigits 7 = [7] := by decide
+  have threes : word [3,3,3] = [3,3,3] := by decide
+  simp only [word_cons,seven,word_append,threes,List.append_assoc,List.cons_append,List.nil_append] at e1 e2 e3 e4 ⊢
+  exact (((Relation.TransGen.single e1).tail e2).tail e3).tail e4
+
+lemma pack (w : List ℕ) (h : ∀ d ∈ w, alphabet d) :
+    ∃ T : List ℕ, word T = word w ∧ ∀ x ∈ T, Nat.Prime x := by
+  induction w with
+  | nil => exact ⟨[],rfl,by simp⟩
+  | cons d t ih =>
+    obtain ⟨T,hw,ht⟩ := ih (fun x hx => h x (by simp [hx]))
+    obtain ⟨hd,hp⟩ := tokens_ok (h d (by simp))
+    refine ⟨tokens d ++ T, by simp [hd,hw], ?_⟩
+    intro x hx
+    exact (List.mem_append.mp hx).elim (hp x) (ht x)
+
+theorem embedding : OMA.R_oeis_a401163_R1.H2 := by
+  intro A B w hctx hnon hall
+  change Relation.TransGen Step (val (word A ++ [3,3,3] ++ word B))
+    (val (word A ++ [3,3,3] ++ word w ++ word B))
+  induction w with
+  | nil => contradiction
+  | cons d t ih =>
+    have hd := hall d (by simp)
+    have ht : ∀ x ∈ t, alphabet x := fun x hx => hall x (by simp [hx])
+    by_cases he : t = []
+    · subst t
+      simpa only [word_cons, show word [] = [] from rfl, List.append_nil] using insert_block A B d hctx hd
+    · have first := ih he ht
+      obtain ⟨T,hw,hp⟩ := pack t ht
+      have last := insert_block A (T++B) d (by
+        intro x hx
+        simp only [List.mem_append] at hx
+        rcases hx with ha | hm | hb
+        · exact hctx _ (by simp [ha])
+        · exact hp x hm
+        · exact hctx _ (by simp [hb])) hd
+      simp only [word_append,hw,word_cons,List.append_assoc] at last first ⊢
+      exact first.trans last
+
+end Alphabet

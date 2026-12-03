@@ -1,0 +1,106 @@
+Source: The Online Encyclopedia of Integer Sequences, https://oeis.org/history?seq=A401163
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Plain-text extraction from the historical research snapshot.
+
+login
+The OEIS is supported by the many generous donors to the OEIS Foundation.
+Year-end appeal: Please make a donation to the OEIS Foundation
+to support ongoing development and maintenance of the OEIS.
+We are now in our 62nd year, we have over 400,000 sequences,
+and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).
+Other ways to Give
+Revision History for A401163
+(Bold, blue-underlined text is an addition;
+faded, red-underlined text is a deletion.)
+Showing entries 1-10
+| older changes
+A401163
+Primes p such that, considering only splits containing at least one composite segment, the set of terminal primes reachable along shortest paths has cardinality at least 2.
+(history;
+published version)
+#24 by OEIS Server at Wed Oct 28 19:01:59 EDT 2026
+LINKS
+Sean A. Irvine, <a href="/A401163/b401163_2.txt">Table of n, a(n) for n = 1..10000</a> (terms 1..827 from Li Jingtao)
+#23 by Sean A. Irvine at Wed Oct 28 19:01:59 EDT 2026
+STATUS
+editing
+approved
+Discussion
+Wed Oct 28
+19:01
+OEIS Server: Installed first b-file as b401163.txt.
+#22 by Sean A. Irvine at Wed Oct 28 19:01:43 EDT 2026
+LINKS
+Li Jingtao, Sean A. Irvine, <a href="/A401163/b401163_12.txt">Table of n, a(n) for n = 1..10000</a> (terms 1..827</a> from Li Jingtao)
+#21 by Sean A. Irvine at Wed Oct 28 16:45:49 EDT 2026
+PROG
+(Python) # see linked programSee Links
+Discussion
+Wed Oct 28
+16:46
+Sean A. Irvine: This is very borderline for acceptance in terms of general interest.
+#20 by Sean A. Irvine at Wed Oct 28 16:45:36 EDT 2026
+COMMENTS
+The process: Given a prime p, consider all ways to split its decimal representation into consecutive segments such that (i) no segment equals 1, (ii) no segment has a leading zero, and (iii) at least one segment is composite. For each such split, replace every composite segment by its prime factors in ascending order, then concatenate all resulting primes, preserving the original order of segments. If the concatenated number is prime, the process terminates; otherwise, repeat the splitting on the new number. A terminal prime is a prime at which the process terminates. (It is conjectured, but not proved,  that every prime eventually terminates.)
+STATUS
+proposed
+editing
+#19 by Jason Yuen at Wed Oct 21 00:30:23 EDT 2026
+STATUS
+editing
+proposed
+#18 by Jason Yuen at Wed Oct 21 00:30:08 EDT 2026
+DATA
+89, 157, 167, 229, 251, 263, 269, 367, 383, 389, 431, 439, 449, 457, 463, 467, 487, 499, 503, 509, 521, 563, 599, 607, 613, 617, 643, 647, 653, 659, 661, 719, 727, 733, 769, 821, 829, 839, 853, 857, 859, 881, 883, 919, 947, 953, 967, 977, 983, 997, 1021, 1049, 1051, 1063, 1069, 1091, 1093, 1097, 1103, 1117, 1123, 1129, 1163, 1181, 1193, 1223, 1229, 1259, 1279, 1289, 1297, 1303, 1307, 1327, 1367, 1381, 1427, 1433, 1439, 1447, 1451, 1459, 1471, 1481, 1483, 1487, 1493, 1543, 1549, 1559, 1567, 1597, 1607, 1609, 1613, 1619, 1621, 1637, 1669, 1697, 1699
+LINKS
+Li Jingtao, <a href="https://doi.org/10.5281/zenodo.2339392423393923">Prime reincarnation</a>, Zenodo preprint, 2026.
+STATUS
+proposed
+editing
+#17 by Michael S. Branicky at Sun Oct 18 11:30:29 EDT 2026
+STATUS
+editing
+proposed
+Discussion
+Sun Oct 18
+11:37
+Li Jingtao: Thank you, Michael! I understand regarding the xrefs style. I really appreciate all your help, code optimizations, and guidance throughout this process. I will wait for the final review.
+#16 by Michael S. Branicky at Sun Oct 18 11:29:29 EDT 2026
+LINKS
+Li Jingtao, <a href="/A401163/a401163.txt">TITLE FOR LINKPython program</a>.
+CROSSREFS
+Cf. A000040 (primes), , A080670 (prime factor concatenation), , A359978 (splitting prime and concatenating), , A037274 (Home Primes), , A195264.
+STATUS
+proposed
+editing
+Discussion
+Sun Oct 18
+11:30
+Michael S. Branicky: Thank you.
+No need for parenthetical names in xrefs (you can see these on hover over).
+I will propose and see what others think.
+#15 by Li Jingtao at Sun Oct 18 11:21:42 EDT 2026
+STATUS
+editing
+proposed
+Showing entries 1-10
+| older changes
+Lookup
+Welcome
+Wiki
+Register
+Music
+Plot 2
+Demos
+Index
+WebCam
+Contribute
+Format
+Style Sheet
+Transforms
+Superseeker
+Recents
+The OEIS Community
+Maintained by The OEIS Foundation Inc.
+Last modified December  2 03:56 EST 2026.  Contains 402257 sequences.
+License Agreements, Terms of Use, Privacy Policy

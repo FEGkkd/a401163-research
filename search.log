@@ -1,0 +1,3 @@
+two-zero primes 652 unique successor 120 inverse checked 117
+witness lengths (0 means censored) Counter({2: 64, 0: 26, 1: 18, 3: 12})
+long example (20201, [[20201, (20, 201), 225367], [225367, (2, 2, 53, 6, 7), 2253237], [2253237, (2, 25, 323, 7), 25517197]])
