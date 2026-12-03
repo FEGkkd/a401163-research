@@ -1,0 +1,14 @@
+{"1124779":[[333,6,3113],[3113,8,11283],[11283,26,112273],[112273,38,1123713],[1123713,70,1124779]],"3374337":[[333,4,3337],[3337,12,33377],[33377,23,333711],[333711,40,477111],[477111,38,477337],[477337,56,3374337]]}
+D ∩ 3^(-1)D 11839 gcd differences 2 first letters [10337953, 10357757, 10361593, 10369259, 10370793, 10371593]
+transfer (incoming rows, outgoing columns): [[11839, 26645, 21218], [0, 0, 0], [7920, 19620, 16192]]
+two-letter pairs: 308208481 one-letter gcd of differences: 2
+SHA256 of the reused round-two index: 1c46cc263f643e623826f713cd87dd6c0733ded61090584ee481992a7a1c111f
+inverse reconstruction verified all nine entries and the difference gcd
+'A401163.RoundSeven.path1124779' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.path3374337' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.carry' depends on axioms: [propext]
+'A401163.RoundSeven.folded_scale' depends on axioms: [propext]
+'A401163.RoundSeven.rewritePrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.oppositeSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.pairedWhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.commonFactor' depends on axioms: [propext, Quot.sound]

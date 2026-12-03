@@ -1,0 +1,11 @@
+Problem: oeis-a401163
+Round: 7
+Authenticated platform handle: FEGkkd
+Plan note: 995959
+Result notes: 998802, 998805, 998918, 998920, 999603
+Reproduction on Ubuntu: exit 0 (two ways to count and three Lean files)
+Original target official check: exit 1, REJECTED: lint: forbidden: 'sorry'
+Full solution submitted: no
+Lease release reason: missing_lemma
+Lease release: exit 0, {"ok":true}
+Known reduction tracked separately: R2. No new solutions or reductions PR was created this round.

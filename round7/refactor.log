@@ -1,0 +1,3 @@
+'A401163.RoundSeven.oppositeSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.pairedWhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.commonFactor' depends on axioms: [propext, Quot.sound]

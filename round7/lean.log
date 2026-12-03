@@ -1,0 +1,4 @@
+'A401163.RoundSeven.path1124779' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.path3374337' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSeven.carry' depends on axioms: [propext]
+'A401163.RoundSeven.folded_scale' depends on axioms: [propext]

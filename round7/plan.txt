@@ -1,0 +1,1 @@
+PLAN: Analyze the signed Type II obstruction via comparators that match growing blocks of boundary digits, remove proper prime-power columns, and locate any remaining parity-sensitive interactions. No extension of finite seed searches.

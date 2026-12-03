@@ -1,0 +1,15 @@
+# Prime mass when the middle decimal blocks can vary freely
+
+Use Q,X,H,P,D,N,a_i,x0 from Cofactor-distribution.md. Fix ell leading and t trailing base-Q letters of the k variable positions to letters from D. The complete leading R_g and six-digit suffix a_i always stay fixed. Write j=k-ell-t and Y=Q^j. In each such cell allow the middle j positions to range freely over [0,Y), including strings with leading zeros. Give each resulting number weight |D|^j/Y. Let B(n) denote this comparator. Its mass is 2N. Cells are disjoint even for the two distinct suffixes.
+
+**Primes with these boundaries.** For ell+t<=.40k the actual logarithmically weighted prime mass of B is (5+o(1))N, uniformly in the allocation of the outer blocks. For each fixed cell its numbers form Y consecutive terms in a reduced progression of modulus q=H Q^t, with radical 10. Write its interval as (x-qY,x], ending at the last term, so x is asymptotic to x0. Its length divided by phi(q) is (5/2)Y >= (5/2)X^.60. This exceeds x^(7/12+epsilon) for some absolute epsilon>0. The short-interval prime number theorem for powerful moduli, Thorner--Zaman (3.2), gives (1+o(1))(5/2)Y for the log-prime sum, uniformly in the fixed boundary. For all q beyond a constant depending on the fixed radical the exceptional zero is absent by their criterion preceding (3.2). The finitely many smaller q are covered by the fixed-modulus short-interval prime number theorem (or their Theorem 1.1 with Remark 1.2 and the fixed zero bounded away from 1). Multiplying by the common weight and summing the 2|D|^(ell+t) cells proves the assertion. [Thorner and Zaman, section 3](https://arxiv.org/pdf/2108.10878#page=7)
+
+**Individual cofactor counts.** If ell+t<=.15k, put R=x0/X^.38. For every r<=R coprime to 10,
+
+    sum_(p prime) (log p) B(rp) = (5+o(1)) N/r,
+
+uniformly. Indeed, division by r gives one reduced progression for p modulo q (r invertible), in an interval of length qY/r with upper endpoint x/r. It suffices that Y/r >= (x/r)^(7/12+epsilon). The ratio to that power is smallest for the largest r, and at r=R it exceeds a fixed positive power of X since .15 < .38*(1-7/12). Interval rounding at nonintegral endpoints is harmless with the strict margin. The error factor in (3.2) beats every fixed inverse log power since x/r >= X^(.38+o(1)). Bounded q are handled as above. Nonunit r have zero mass.
+
+**Divisibility comparator.** On unit moduli d the count per cell differs from Y/d by at most one. Its total weighted error over d<=X^theta is O(N X^theta/Y). Thus through theta<alpha/2 this comparator shares all low-divisor tests with the flat one when ell+t<=.40k. For the actual D family, the missing issue is simultaneous prime occurrence with all j middle letters in D. The bound matches every prescribed outer cell individually and provides no such middle-letter condition.
+
+The cofactor theorem in the companion note concerns the fully restricted family and only gives averages over r divisible by d. The pointwise estimate here is for freely varying middle positions. No comparison with the fully restricted W(1) follows.
