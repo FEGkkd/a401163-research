@@ -1,0 +1,8 @@
+'A401163.RoundSixteen.cutoff_complements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.five_factor_marked_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.five_factor_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.top_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.gross_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.positive_length_of_positive_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.witness_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundSixteen.five_factor_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

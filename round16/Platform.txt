@@ -1,0 +1,13 @@
+A401163 round 16, Ubuntu, 2026-12-03
+Account FEGkkd. Only oeis-a401163 was leased.
+Accepted public plan 1060409
+Accepted factor-window note 1061083
+Accepted filtered-true-shapes note 1061089
+Accepted sign and first five-factor bound note 1061092
+Accepted full-word spectral truncation note 1061094
+Accepted parity obstacle and positive witness note 1061097
+Accepted sharper two-window five-factor bound note 1061260
+Auxiliary Lean replay 0. Original official checker 1, proof template contains sorry.
+Release command tools/oma.sh release oeis-a401163 missing_lemma
+Release exit 0. Server acknowledgement {"ok":true}.
+No proof or new reduction submitted.

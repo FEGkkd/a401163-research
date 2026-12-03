@@ -1,0 +1,29 @@
+{
+  "task": "oeis-a401163",
+  "round": 16,
+  "verdict": "partial_results_only",
+  "status": {
+    "fixed_epsilon": "open",
+    "h3": "open",
+    "original_main": "open",
+    "counterexample": "none"
+  },
+  "derived_quantities": {
+    "digital_level": "theta=.38 < log_Q(|D|)/2",
+    "horizontal": "(.17,.21]",
+    "five_factor_upper": "(10/19)(70 log(200/153)-63 log(7/6)-44 log(51/44)) < 1.339",
+    "sufficient_complement_limsup": "at least -3.66, for E_k=T_k minus the genuine negative marked U-rough five-factor term"
+  },
+  "checks": [
+    "signed inner sums before absolute values",
+    "prime powers removed on alpha>1/2 support",
+    "fixed eta then thin delta then length to infinity",
+    "actual digit law vs flat and artificial parity model",
+    "five-factor dual majorant independently rederived and constant evaluated with rational bounds",
+    "rough and spectral localizations apply independently; no simultaneous intersection asserted",
+    "unbounded source g(k), positive-length reachability inherited from round six",
+    "archive does not elevate paper estimates to Lean declarations"
+  ],
+  "review": "Separate mathematical reviewers within the same model family, followed by a synthesis audit. This is not external peer review.",
+  "remaining": "Upper/lower control of the true signed complement, in particular rough two-, three- and four-factor composite rows against crossing small-prime-radical rows; intermediate Fourier correlation with mu and Lambda."
+}

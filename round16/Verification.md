@@ -1,0 +1,11 @@
+# Verification
+
+All exponents and error estimates concern k tending to infinity on the original reachable full-word family. No finite-range trajectory, initial-prime, primality or candidate sweep was run. The proof of the 1.339 bound counts incidences on the genuine full words with the digital distribution level .38. The test h is nonnegative when passing to a superset. Arithmetic signs are kept through the horizontal cancellation. Paper estimates are relative to the previously proved aggregate all-moduli digit discrepancy and classical results cited in the notes.
+
+Independent same-model mathematical reviews checked the factor decomposition, the filtered and unfiltered sums, spectral truncation and boundary conditions. The smaller direct five-factor bound received a separate review of both integrals, the discontinuity at .21, the row-normalization error, and the implication for the complement. The residual strong enough to settle H3 is explicitly open.
+
+The local auxiliary file CutoffBudget.lean is compiled by bash round16/reproduce.sh on the Ubuntu host with the previous verified library and Lean 4.33.1. Its eight declarations verify complement signs, the top cofactor, the crossing calibration, the finite averaging implication, the two-mark witness rational margin, the first five-factor constant, the sharper direct integral certificate, and the algebra behind the five-mark majorant. Their reported axioms are among propext, Classical.choice, and Quot.sound. The analytic sieve and Fourier estimates are written arguments.
+
+The official tools/oma.sh check oeis-a401163 returned exit 1 on the original proof template with "REJECTED: lint: forbidden: 'sorry'". The original Step and theorem were left intact. No solution or reduction PR was submitted this round. The platform pending-submission query returned zero results. An exact-title-term GitHub open-PR query returned zero matches; a fresh fetch of the previously known batch PR #184059 hit transport/server errors, so this round makes no independent assertion about its current files. The previous round documented a reduction path in that batch.
+
+Ubuntu keeps the individual verification and platform outputs in /home/ubuntu/math/a401163/round16. The author-facing archive contains the sources, research notes, public-note texts, and the summarized verification and release receipts.
