@@ -1,0 +1,16 @@
+A401163 / R2.H3 / fifth-round verification
+Host directory: /home/ubuntu/math/a401163/round5
+Lean toolchain: 4.33.1, existing pinned formal-conjectures dependencies.
+Command: bash round5/reproduce.sh
+Exit status: 0
+Independent trial-division replay: 13, 17, 11, 13 steps; 52 distinct legal edges.
+The four new Lean modules compiled. The only axioms printed for the selected theorems were among propext, Classical.choice, Quot.sound. The verifier regenerated a fresh Padding.olean in a temporary directory.
+Cycle.json SHA-256: 31dcd21053206490265f4a47b458ba32a1022e9b2adf38f9584cf9545beb7d65
+Original target command: tools/oma.sh check oeis-a401163
+Exit status: 1
+Official output: REJECTED: lint: forbidden: 'sorry'
+That placeholder is in the unchanged original proof stub. No proof of H3 or main was submitted. The infinite-family arguments and the quantitative analysis are mathematical papers in this directory. Finite block paths, the tiling and coprimality calculations, padding and the exceptional exponent bound were checked separately in Lean.
+Platform plan receipt: 979477
+Platform research-note receipts: 986590 (cyclotomic suffix), 986594 (cost and counting), 986600 (fives and prime window), 986916 (exponent eleven).
+Release reason: missing_lemma
+Release response: {"ok":true}

@@ -1,0 +1,1 @@
+PLAN: Attack R2.H3 on the rightmost-factor side. Quantify the cost of freezing the largest factor, obtain many terminal primes from the existing block certificate, and test whether this can reach the left-padded prime family. No finite-range verification of starting primes.

@@ -1,0 +1,12 @@
+DONE: R2.H3 partial, original Step. For each A>=1, infinitely many distinct p=1 mod 10^A are the LAST prime token of actual reachable states R_j||p from the fixed source R_11. Here R_n is n threes. The whole endpoint need not be prime.
+
+Four certified context-stable paths from 7-runs have U=7825421, V=4578217, S=7776217, T=45782223 as endpoints. For reproducibility the following are the cut-mask sequences. Bit i cuts just after the zero-based digit i, including the last cut. Each next word concatenates the sorted prime factors of the pieces.
+777->4578217: 6,8,16,24,16,42,45,41,39,32,117,117,122,113,113,65,96
+777->7776217: 4,9,29,37,34,58,97,80,80,97,97
+77->7825421: 2,4,10,16,49,32,40,65,82,77,77,78,64
+77->45782223: 2,4,8,26,58,50,49,35,91,64,80,155,128
+Independent exact trial division checked the 52 distinct legal edges, and four Lean Path theorems checked them in arbitrary prime-token contexts.
+
+For t>=1 write c=U^t||7777 (word powers), d=7t+4, B=10^d, w=c(B-1). Its digits are (c-1)||9s-complement(c-1). Since complement(U)=217,4578 concatenated, V=4578,217, S=7776,217 and T=4578,2223, we have w=U^t S V^(t-1) T. The cursor 333->3337 emits all required sevens; the four local rewrites produce z_k=w^k||c after R_11. Algebra gives (B+1)z_k=c(B^(2k+1)+1). For 2k+1=5^s write Z_s=z_k. The ratio D_s=Z_(s+1)/Z_s=(x^5+1)/(x+1), x=B^(5^s), is >1 and coprime to x+1: it is 5 mod x+1 and 5|x. Earlier D_i divide x+1. Thus the D_i are pairwise coprime and p_s=P+(Z_s) is nondecreasing and tends to infinity. Eventually p_s does not divide 2B(B+1)c. Then ord_p(B)=2*5^v where v tends to infinity: v<=M implies p divides fixed B^(2*5^M)-1. For given A choose J>=A, J=4 mod 6, d=10^J=4 mod 7 and t=(d-4)/7. The order-of-a-power formula now gives ord_p(10)=2^(J+1)*5^(J+v) once v>=1. Hence 10^A|p-1. Split Z_s as one composite segment; p is genuinely last. Normalize all earlier factors with the old frozen cursor to obtain R_j||p. The tiling identity, fifth split and quotient coprimality also passed the Lean kernel.
+
+Limitation: Z_s has L=d*5^s digits, while every divisor prime comes from c or some D_i<10^(4L/5). Thus h=digits(p)<=4L/5 and strict growth forces j>=11+h/4 on this extraction, outside the old h/8 prefix guarantee. No proof of H3.

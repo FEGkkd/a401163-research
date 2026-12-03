@@ -1,0 +1,3 @@
+'A401163.RoundFive.Cycle.tile_identity' depends on axioms: [propext, Quot.sound]
+'A401163.RoundFive.Cycle.fifth_split' depends on axioms: [propext]
+'A401163.RoundFive.Cycle.fifth_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
