@@ -1,0 +1,6 @@
+'A401163.RoundFour.decimal_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.nested' depends on axioms: [propext]
+'A401163.RoundFour.scale' depends on axioms: [propext]
+'A401163.RoundFour.locally_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.append_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.append_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]

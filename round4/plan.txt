@@ -1,0 +1,1 @@
+PLAN: R2.H3 only. Seek an unbounded source-weight path to primes, using inverse language or a prime theorem with verified hypotheses. Use prior certificates as inputs; do not extend numerical verification ranges.

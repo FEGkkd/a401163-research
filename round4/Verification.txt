@@ -1,0 +1,33 @@
+Lean command: bash round4/reproduce.sh
+'A401163.RoundFour.decimal_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.nested' depends on axioms: [propext]
+'A401163.RoundFour.scale' depends on axioms: [propext]
+'A401163.RoundFour.locally_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.prepend_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.prepend_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.append_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.append_sevens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.pad_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.pad_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A401163.RoundFour.h3_of_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked modules in /tmp/tmp.mTo5wJrXPN
+
+Lean process exit
+0
+
+Original command: tools/oma.sh check oeis-a401163
+REJECTED: lint: forbidden: 'sorry'
+
+Official command process exit (the lint verdict is above)
+1
+
+Platform note receipts (plan, right chains, left chains, uniform, averaged, padding)
+{"ok":true,"problem":"oeis-a401163","id":970321}
+{"ok":true,"problem":"oeis-a401163","id":977247}
+{"ok":true,"problem":"oeis-a401163","id":977254}
+{"ok":true,"problem":"oeis-a401163","id":977257}
+{"ok":true,"problem":"oeis-a401163","id":977259}
+{"ok":true,"problem":"oeis-a401163","id":977270}
+
+Lease release: [redacted]
+{"ok":true}
